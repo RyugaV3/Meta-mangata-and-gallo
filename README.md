@@ -63,16 +63,15 @@ No additional dependencies are required. An internet connection is needed to loa
 
 ## Acknowledgements
 
-- **Meta** — Provider of the HTML and CSS in Depth course, original portfolio assessment, fictional client persona and supplied course assets.
+- **Meta Platforms, Inc.** — Provider of the HTML and CSS in Depth course, original portfolio assessment, fictional client persona and supplied course assets.
 - **Coursera** — Learning platform through which the course was completed.
 - **Pexels** — Photography provided under the [Pexels License](https://www.pexels.com/legal-pages/license/).
   - [Hero Photography](https://www.pexels.com/photo/9837418/)
   - [Engagement Rings](https://www.pexels.com/photo/30541188/)
   - [Wedding & Anniversary](https://www.pexels.com/photo/13080333/)
   - [Artisan Craftsmanship](https://www.pexels.com/photo/6263065/)
-- **ChatGPT (OpenAI)** — Creative and technical collaboration throughout the iterative design and development process.
 
-Mangata & Gallo is a fictional brand. This website was developed for educational and professional portfolio purposes. Original course materials and third-party assets retain their respective ownership.
+Mangata & Gallo is a fictional brand. This website was developed as an educational portfolio project. Original course materials and third-party assets retain their respective ownership.
 
 ---
 
