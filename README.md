@@ -53,8 +53,8 @@ The result is an exploration of how storytelling, psychology and thoughtful desi
 Clone the repository:
 
 ```bash
-git clone https://github.com/RyugaV3/mangata-and-gallo.git
-cd mangata-and-gallo
+git clone https://github.com/RyugaV3/Meta-mangata-and-gallo.git
+cd Meta-mangata-and-gallo
 ```
 
 Open `index.html` in your browser.
