@@ -2,7 +2,7 @@
 
 *Classical Elegance — The Beginning of Forever.*
 
-**[Explore the Live Website](https://ryugav3.github.io/mangata-and-gallo/)**
+**[Explore the Live Website](https://ryugav3.github.io/Meta-mangata-and-gallo/)**
 
 ## Website Preview
 
